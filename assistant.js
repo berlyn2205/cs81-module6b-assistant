@@ -43,3 +43,41 @@ PersonalAssistant.prototype.reportMood = function() {
 
   console.log("Mood:", this.mood);
 };
+
+
+// Creating a new assistant object.
+let myAssistant = new PersonalAssistant("Jarvis");
+
+
+// Introduce the assistant.
+console.log("Hi! I'm " + myAssistant.name + ", your assistant.");
+
+
+// Show starting mood.
+myAssistant.reportMood();
+
+
+// Add real tasks from your week.
+myAssistant.addTask("Finish JavaScript assignment");
+myAssistant.addTask("Practice nail techniques");
+myAssistant.addTask("Study for computer science class");
+
+
+// Show number of tasks.
+console.log("You have", myAssistant.tasks.length, "tasks left.");
+
+
+// Complete tasks.
+myAssistant.completeTask();
+
+
+// Change mood after completing a task.
+myAssistant.mood = "accomplished";
+
+
+// Show final mood.
+myAssistant.reportMood();
+
+
+// Show remaining tasks.
+console.log("You have", myAssistant.tasks.length, "tasks left.");
